@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freegeminiskills.top-2563eb)](https://www.freegeminiskills.top)
 
 A **compositional Gemini Workspace & Multimodal kit** pairing three real, runnable Google Apps Script automations (Gmail VIP labeler, Sheets WoW KPI digest, Docs action-item extractor) with three Gemini CLI multimodal `SKILL.md` playbooks.
 
@@ -32,3 +33,11 @@ git clone https://github.com/c1a1o1/gemini-workspace-multimodal-kit.git
 cd gemini-workspace-multimodal-kit
 python3 scripts/validate.py
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Gemini Skills — gemini-workspace-multimodal-kit](https://www.freegeminiskills.top/tool/gemini-workspace-multimodal-kit)
+- **Browse Category**: [Google Workspace on Free Gemini Skills](https://www.freegeminiskills.top/category/google-workspace)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freegeminiskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Gemini Skills](https://www.freegeminiskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freegeminiskills.top/submit) · [Custom engineering & integrations](https://www.freegeminiskills.top/custom-dev)

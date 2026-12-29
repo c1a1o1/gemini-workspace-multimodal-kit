@@ -9,3 +9,6 @@ description: Turn a bug screen recording into timestamped reproduction steps, ex
 2. Note visible URL, console/toast errors, disabled buttons, or flickering layouts.
 3. Emit minimal numbered reproduction steps plus Expected vs Actual.
 4. Propose 2-3 testable hypotheses ranked by likelihood.
+
+---
+*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/tool/gemini-workspace-multimodal-kit)*
