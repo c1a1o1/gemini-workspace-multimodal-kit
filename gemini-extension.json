@@ -1,0 +1,6 @@
+{
+  "name": "gemini-workspace-multimodal-kit",
+  "version": "1.0.0",
+  "description": "Runnable Google Apps Script automations for Gmail, Sheets, and Docs plus multimodal Gemini CLI skills.",
+  "contextFileName": "README.md"
+}
