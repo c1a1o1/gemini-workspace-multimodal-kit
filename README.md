@@ -34,6 +34,8 @@ cd gemini-workspace-multimodal-kit
 python3 scripts/validate.py
 ```
 
+> **More in this category:** Browse **104+ free Google Workspace Gemini skills** (860+ total in the directory) on [Free Gemini Skills](https://www.freegeminiskills.top/category/google-workspace).
+
 ## Live Setup Guide, Interactive Tools & More
 
 - **Setup Guide & Overview**: [Free Gemini Skills — gemini-workspace-multimodal-kit](https://www.freegeminiskills.top/tool/gemini-workspace-multimodal-kit)
